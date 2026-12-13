@@ -13,10 +13,10 @@ Este repositório contém os notebooks, scripts e análises desenvolvidos durant
 - [Laboratório Prático 06](Unidade_2/Aula_06/laboratorio_06.ipynb)
 - [Exercício 06](Unidade_2/Aula_06/exercicio_lab06.ipynb)
 - [Laboratório Prático 07](Unidade_2/Aula_07/laboratorio_07.ipynb)
-- [Exercício 07]()
+- [Exercício 07](Unidade_2/Aula_07/exercicio_lab07.ipynb)
 - [Laboratório Prático 08](Unidade_2/Aula_08/laboratorio_08.ipynb)
-- [Exercício 08]()
-- [Laboratório Prático 09]()
+- [Exercício 08](Unidade_2/Aula_08/exercicio_lab08.ipynb)
+- [Laboratório Prático 09](Unidade_2/Aula_09/laboratorio_09.ipynb)
 - [Exercício 09]()
 - [Laboratório Prático 10](Unidade_2/Aula_10/laboratorio_10.ipynb)
 - [Exercício 10]()
@@ -25,4 +25,4 @@ Este repositório contém os notebooks, scripts e análises desenvolvidos durant
 - [1º Laboratório Avaliativo da Unidade 2]()
 - [2º Laboratório Avaliativo da Unidade 2]()
 
-### Unidade 03
+### Unidade 03 
